@@ -1,0 +1,8 @@
+POST http://localhost:3000/api/email/generate
+Content-Type: application/json
+
+{
+  "purpose": "Request a leave",
+  "recipient_name": "Rahul",
+  "tone": "Professional"
+}
