@@ -58,8 +58,8 @@ The response time may vary depending on the API response.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd YOUR_PROJECT_FOLDER
+git https://github.com/arnabroy2003/AI_Powered_Email_Template_Generator
+cd AI_Powered_Email_Template_Generator
 ```
 
 ### 2. Install dependencies
